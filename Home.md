@@ -2,7 +2,7 @@ Documentação do projeto [Houdini](https://github.com/houdiniproject/houdini) q
 
 ## Integrantes
 Nome                  | Matrícula | 
-----------------------|-----------|--------------------
+----------------------|-----------|
 Lucas Ganda           | 170039668|  
 Daniel de Souza       | 170008371| 
 Thiago Aparecido      | 180028260| 
