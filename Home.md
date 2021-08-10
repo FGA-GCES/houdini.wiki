@@ -9,3 +9,4 @@ Thiago Aparecido      | 180028260|
 Igor Paiva            | 180018728|
 Marcelo Victor        | 180054082|  
 Nícalo Ribeiro        | 160016169|
+Heron Rodrigues       | 160124484|
