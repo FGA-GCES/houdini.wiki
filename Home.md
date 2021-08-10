@@ -7,3 +7,4 @@ Lucas Ganda           | 170039668|
 Daniel de Souza       | 170008371| 
 Thiago Aparecido      | 180028260| 
 Igor Paiva            | 180018728|
+Marcelo Victor        | 180054082|
