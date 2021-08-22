@@ -1,4 +1,5 @@
 * [Home](Home)
 
 * Sprint 1
-  * [Planejamento](Sprint1)
+  * [Planejamento](PlanejamentoSprint1)
+  * [Revisão](RevisaoSprint1)

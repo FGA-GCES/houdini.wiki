@@ -12,7 +12,6 @@ Na primeira semana da Sprint, o principal objetivo do grupo é entender o contex
 
 ### Critérios para a divisão
 A divisão foi feita a partir de uma planilha de horários disponíveis dos integrantes durante a semana, de forma que todos os pares tivessem horários livres semelhantes para que pudessem realizar o trabalho em conjunto.
-
 ![planilha](assets/Pasta_de_Trabalho_Planilha.jpg)
 
 ### Divisão
@@ -31,6 +30,10 @@ Configurar o ambiente       | Todos os integrantes |
 [[BUG] Exclusionary term related to Custom Fields](https://github.com/FGA-GCES/houdini/issues/2) | [heronsousa](https://github.com/heronsousa) e [tamarabarbosa](https://github.com/tamarabarbosa) |
 [The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/FGA-GCES/houdini/issues/4) | [igor-paiva](https://github.com/igor-paiva), [marcelog5](https://github.com/marcelog5) e [thiagolopess](https://github.com/thiagolopess) |
 [Image Size Bug on Campaigns](https://github.com/houdiniproject/houdini/issues/96), [Event Header/Hide Header Text Bug](https://github.com/houdiniproject/houdini/issues/40) | [IagoTheophilo](https://github.com/iagotheophilo) e [nicaloribeiro](https://github.com/nicaloribeiro) |
+
+## Referências
+
+> SCHWABER, Ken; SUTHERLAND, Jeff. “Guia do Scrum - Um guia definitivo para o Scrum: As regras do jogo”. Scrum.Org and ScrumInc, 2014.
 
 ## Versionamento
 
