@@ -23,6 +23,19 @@
 - Falta de comunicação com os mantenedores no início da sprint
   - Buscamos interagir nas Issues e PRs criados com o objetivo de melhorar a interação de acordo com o que foi recomendado no feedback
 
+## Relatórios por duplas/trio
+
+### Trio 1 (Igor Paiva, Marcelo Silva e Thiago Lopes)
+
+1. Fizemos a configuração do ambiente para que pudéssemos começar a contribuir com o projeto
+2. Escolhemos uma issue um pouco mais simples para resolvermos e nos ambientarmos às tecnologias: [[BUG] The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/houdiniproject/houdini/issues/586)
+3. Investigamos o problema e entendemos o que deveria ser feito, após entender o problema começamos a pensar na solução
+4. Vimos que para resolver o problema era necessário validar os estados da model Nonprofit, e para isso era interessante usar uma [validation do Rails](https://guides.rubyonrails.org/active_record_validations.html)
+5. Percebemos que o projeto já tinha como dependência a [gem countries](https://github.com/countries/countries) que fornece uma lista de estados de cada país, porém ao realizar a validação na rota era utilizado uma lista de estados _hardcoded_, e pensamos que era legal utilizar a gem. Ao confirmar se a mudança era possível com os mantenedores implementamos dessa forma
+6. Ao finalizar as mudanças e testar localmente começamos a fazer os testes automatizados em todos os lugares relacionados
+7. Após a submissão do PR (https://github.com/houdiniproject/houdini/pull/658) foram solicitadas algumas mudanças
+8. Após as correções serem submetidas o mantenedor solicitou um teste automatizado relativo as rotas no software, visando testar a falha inicial do software possibilitar rotas que não exitem quando utilizado um Estado que não está presente nos Estados Unidos. Essa tarefa ficou como pendência para a sprint seguinte.
+
 ## O que vem a seguir?
 
 - Correção das mudanças solicitadas pelos mantenedores
