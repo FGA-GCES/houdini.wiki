@@ -36,6 +36,17 @@
 7. Após a submissão do PR (https://github.com/houdiniproject/houdini/pull/658) foram solicitadas algumas mudanças
 8. Após as correções serem submetidas o mantenedor solicitou um teste automatizado relativo as rotas no software, visando testar a falha inicial do software possibilitar rotas que não exitem quando utilizado um Estado que não está presente nos Estados Unidos. Essa tarefa ficou como pendência para a sprint seguinte.
 
+### Dupla 1 (Lucas Ganda e Daniel Sousa)
+
+1. Fizemos a configuração do ambiente para que pudéssemos começar a contribuir com o projeto.
+2. Ao rodar o projeto, notamos que a identidade visual foi pouco trabalhado e que o projeto possui problemas usabilidades que dificultam a utilização
+3. Escolhemos uma issue relacionada à isso: [[FEATURE] Supporters Page Design](https://github.com/houdiniproject/houdini/issues/536).
+4. Começamos a prototipação.
+5. Propomos essas melhorias aos desenvolvedores na issue.
+6. Desenvolvedores nos retornaram algumas melhorias que poderiam ser feitas no nosso protótipo.
+7. Recebemos mais feedbacks dos mantenedores do projeto.
+8. Melhoramos nosso projeto para atender às necessidades.
+
 ## O que vem a seguir?
 
 - Correção das mudanças solicitadas pelos mantenedores
