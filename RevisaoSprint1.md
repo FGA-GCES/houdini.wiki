@@ -47,6 +47,16 @@
 7. Recebemos mais feedbacks dos mantenedores do projeto.
 8. Melhoramos nosso projeto para atender às necessidades.
 
+### Dupla 2 (Heron Rodrigues)
+
+1. Foi realizada a configuração do ambiente para começar a contribuir com o projeto.
+2. Para criar familiaridade com o projeto, procurei uma issue com label [good first issue](https://github.com/houdiniproject/houdini/labels/good%20first%20issue) e dentre as opções, trabalhei na issue [[BUG] Exclusionary term related to Custom Fields](https://github.com/houdiniproject/houdini/issues/460).
+3. No fork criado para trabalharmos com o contribuição do projeto, criei uma [issue](https://github.com/FGA-GCES/houdini/issues/2), avisei no repositório oficial que iria trabalhar na tarefa e mencionei a mesma no repositório destinado a disciplina.
+4. Na issue, é fornecido algumas instruções de como resolve-la. Seguindo os passos que são dados, criei uma `migration` para atualizar o nome da tabela no banco de dados, o nome da `controller` e seus respectivos métodos, além das referencias de cada um.
+5. Criei um [PR](https://github.com/houdiniproject/houdini/pull/665) no repositório oficial para avaliação. Foram solicitadas algumas correções.
+6. A maioria das correções pedidas foram feitas mas a atualização acabou quebrando alguns testes, muitos deles consegui corrigir, porém, outros não obtive sucesso.
+7. Na issue do repositório oficial, criei uma mensagem descrevendo a situação dos testes que não estou conseguindo consertar e estou aguardando resposta além de continuar tentando resolver esses testes que ainda estão falhando.
+
 ## O que vem a seguir?
 
 - Correção das mudanças solicitadas pelos mantenedores
