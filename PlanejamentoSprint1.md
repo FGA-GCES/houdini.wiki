@@ -22,7 +22,7 @@ A divisão foi feita a partir de uma planilha de horários disponíveis dos inte
 
 ## Distribuição das Tarefas
 
-Tarefa                 | Motivo | 
+Tarefa                 | Integrantes | 
 ----------------------------|--------|
 Entender o contexto do projeto | Todos os integrantes | 
 Configurar o ambiente       | Todos os integrantes |
