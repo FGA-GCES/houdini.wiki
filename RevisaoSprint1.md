@@ -55,7 +55,15 @@
 4. Na issue, é fornecido algumas instruções de como resolve-la. Seguindo os passos que são dados, criei uma `migration` para atualizar o nome da tabela no banco de dados, o nome da `controller` e seus respectivos métodos, além das referencias de cada um.
 5. Criei um [PR](https://github.com/houdiniproject/houdini/pull/665) no repositório oficial para avaliação. Foram solicitadas algumas correções.
 6. A maioria das correções pedidas foram feitas mas a atualização acabou quebrando alguns testes, muitos deles consegui corrigir, porém, outros não obtive sucesso.
-7. Na issue do repositório oficial, criei uma mensagem descrevendo a situação dos testes que não estou conseguindo consertar e estou aguardando resposta além de continuar tentando resolver esses testes que ainda estão falhando.
+7. Na issue do repositório oficial, criei uma mensagem descrevendo a situação dos testes que não estou conseguindo consertar e estou aguardando resposta além de continuar tentando resolver esses testes que ainda estão falhando.  
+
+### Dupla 3 (Iago Theóphilo e Nícalo Ribeiro)
+1- Fizemos a configuração do ambiente, tivemos alguns problemas mas foram resolvidos rapidamente;  
+2- Rodamos o projeto para nos ambientarmos;  
+3- Tivemos algumas dificuldades em escolher as issues pois nós da dupla temos um foco no frontend;  
+4- Escolhemos duas issues: [Event Header/Hide Header Text Bug](https://github.com/houdiniproject/houdini/issues/40) e [Image Size Bug on Campaigns](https://github.com/houdiniproject/houdini/issues/96);  
+5- Não conseguimos resolver as issues por conta de problemas para reproduzir o bug;  
+6- Como ficamos bloqueados, demos foco em se ambientar melhor e conhecer mais do código.  
 
 ## O que vem a seguir?
 
