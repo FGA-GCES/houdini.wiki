@@ -1,8 +1,8 @@
-# Revisão da Sprint 1
+# Revisão da Sprint 2
 
 ## O que ficou pronto nessa Sprint?
 
-- 
+- Adequação das pendências da issue [[FEATURE] Supporters Page Design](https://github.com/houdiniproject/houdini/issues/536)
 - Conclusão da issue [[BUG] The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/houdiniproject/houdini/issues/586) (a tarefa foi concluída, mas devido a revisão dos matenedores algumas mudanças precisam ser feitas)
 
 ## Aspectos da Sprint
@@ -35,7 +35,7 @@
 
 ### Dupla 1 (Lucas Ganda e Daniel Sousa)
 
-1. Os mantenedores pediram sugeriram algumas alterações.
+1. Os mantenedores pediram sugeriram algumas alterações na issue.(https://github.com/houdiniproject/houdini/issues/536)
 2. Corrigimos as alterações
 3. Mais alterações foram requisitadas para que o protótipo respeitasse o Material Design.
 4. Fizemos reunião com nosso mentor para colher mais informações dos mantenedores
