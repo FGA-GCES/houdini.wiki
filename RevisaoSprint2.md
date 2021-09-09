@@ -3,7 +3,7 @@
 ## O que ficou pronto nessa Sprint?
 
 - Adequação das pendências da issue [[FEATURE] Supporters Page Design](https://github.com/houdiniproject/houdini/issues/536)
-- Conclusão da issue [[BUG] The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/houdiniproject/houdini/issues/586) (a tarefa foi concluída, mas devido a revisão dos matenedores algumas mudanças precisam ser feitas)
+- Conclusão da issue [[BUG] The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/houdiniproject/houdini/issues/586)
 
 ## Aspectos da Sprint
 
@@ -19,19 +19,18 @@
 - Algumas issues demoraram
   - Tentar finalizar as issues com antecedência, porém podem haver mudanças solicitadas, o que atrasa a conclusão da tarefa.
 - Falta de organização
-  - Organizar melhor a o repositório do fork.
-- Falta de comunicação com os mantenedores
- Buscamos interagir nas Issues e PRs criados com o objetivo de melhorar a interação de acordo com o que foi recomendado no feedback.
+  - Organizar melhor o repositório do fork.
+- Falta de comunicação com os mantenedores.
+  - Buscamos interagir nas Issues e PRs criados com o objetivo de melhorar a interação de acordo com o que foi recomendado no feedback (a tarefa foi concluída, mas devido a revisão dos matenedores algumas mudanças precisam ser feitas)
+
 
 ## Relatórios por duplas/trio
 
 ### Trio 1 (Igor Paiva, Marcelo Silva e Thiago Lopes)
 
-1. Mantenedores sugeriram algumas melhoras e correções 
+1. Mantenedores sugeriram algumas melhoras e correções
 2. Corrigimos as pendências solicitadas pelos mantenedores principais.
-3. O Pull Request foi aceito.(https://github.com/houdiniproject/houdini/pull/658)
-4. As mudanças foram merjadas.
-5. Finalizamos a Issue. [[BUG] The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/houdiniproject/houdini/issues/586)
+3. Mais mudanças foram solicitadas, mas não conseguimos corrigir todas.
 
 ### Dupla 1 (Lucas Ganda e Daniel Sousa)
 
@@ -49,15 +48,16 @@
 4. Na issue, é fornecido algumas instruções de como resolve-la. Seguindo os passos que são dados, criei uma `migration` para atualizar o nome da tabela no banco de dados, o nome da `controller` e seus respectivos métodos, além das referencias de cada um.
 5. Criei um [PR](https://github.com/houdiniproject/houdini/pull/665) no repositório oficial para avaliação. Foram solicitadas algumas correções.
 6. A maioria das correções pedidas foram feitas mas a atualização acabou quebrando alguns testes, muitos deles consegui corrigir, porém, outros não obtive sucesso.
-7. Na issue do repositório oficial, criei uma mensagem descrevendo a situação dos testes que não estou conseguindo consertar e estou aguardando resposta além de continuar tentando resolver esses testes que ainda estão falhando.  
+7. Na issue do repositório oficial, criei uma mensagem descrevendo a situação dos testes que não estou conseguindo consertar e estou aguardando resposta além de continuar tentando resolver esses testes que ainda estão falhando.
 
 ### Dupla 3 (Iago Theóphilo e Nícalo Ribeiro)
-1- Fizemos a configuração do ambiente, tivemos alguns problemas mas foram resolvidos rapidamente;  
-2- Rodamos o projeto para nos ambientarmos;  
-3- Tivemos algumas dificuldades em escolher as issues pois nós da dupla temos um foco no frontend;  
-4- Escolhemos duas issues: [Event Header/Hide Header Text Bug](https://github.com/houdiniproject/houdini/issues/40) e [Image Size Bug on Campaigns](https://github.com/houdiniproject/houdini/issues/96);  
-5- Não conseguimos resolver as issues por conta de problemas para reproduzir o bug;  
-6- Como ficamos bloqueados, demos foco em se ambientar melhor e conhecer mais do código.  
+
+1- Fizemos a configuração do ambiente, tivemos alguns problemas mas foram resolvidos rapidamente;
+2- Rodamos o projeto para nos ambientarmos;
+3- Tivemos algumas dificuldades em escolher as issues pois nós da dupla temos um foco no frontend;
+4- Escolhemos duas issues: [Event Header/Hide Header Text Bug](https://github.com/houdiniproject/houdini/issues/40) e [Image Size Bug on Campaigns](https://github.com/houdiniproject/houdini/issues/96);
+5- Não conseguimos resolver as issues por conta de problemas para reproduzir o bug;
+6- Como ficamos bloqueados, demos foco em se ambientar melhor e conhecer mais do código.
 
 ## O que vem a seguir?
 
