@@ -19,7 +19,7 @@ Continuamos com as equipes da sprint passada, pois ainda estamos trabalhando nas
 
 ## Distribuição das Tarefas
 
-Tarefa                 | Motivo | 
+Tarefa                 | Integrantes |
 ----------------------------|--------|
 [[FEATURE] Supporters Page Design](https://github.com/FGA-GCES/houdini/issues/1) | [dansousamelo](https://github.com/dansousamelo) e [lucasgandac](https://github.com/lucasgandac) |
 [[BUG] Exclusionary term related to Custom Fields](https://github.com/FGA-GCES/houdini/issues/2) | [heronsousa](https://github.com/heronsousa) e [tamarabarbosa](https://github.com/tamarabarbosa) |
@@ -32,6 +32,6 @@ Tarefa                 | Motivo |
 
 ## Versionamento
 
-Modificação                  | Autores | Data | 
+Modificação                  | Autores | Data |
 -----------------------------|---------|------|
 Documentação do planejamento da sprint 2 | [thiagolopess](https://github.com/thiagolopess) | 26/08/2021 |
