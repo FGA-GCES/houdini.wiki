@@ -35,3 +35,4 @@ Tarefa                 | Integrantes |
 Modificação                  | Autores | Data |
 -----------------------------|---------|------|
 Documentação do planejamento da sprint 2 | [thiagolopess](https://github.com/thiagolopess) | 26/08/2021 |
+Correção no nome da coluna na tabela de distribuição de tarefas | [igor-paiva](https://github.com/igor-paiva) | 14/09/2021 |
