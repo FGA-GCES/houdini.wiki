@@ -6,3 +6,5 @@
 * Sprint 2
   * [Planejamento](PlanejamentoSprint2)
   * [Revisão](RevisaoSprint2)
+* Sprint 3
+  * [Planejamento](PlanejamentoSprint3)
