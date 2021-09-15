@@ -1,6 +1,6 @@
 # Houdini
 
-# Planejamento da Sprint 1 - (14/09/2021 - 28/09/2021)
+# Planejamento da Sprint 3 - (31/08/2021 - 14/09/2021)
 
 ## Qual o objetivo da Sprint?
 

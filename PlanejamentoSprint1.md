@@ -1,6 +1,6 @@
 # Houdini
 
-# Planejamento da Sprint 1 - (03/08/2021 - 16/08/2021)
+# Planejamento da Sprint 1 - (03/08/2021 - 17/08/2021)
 
 ## Qual o objetivo da Sprint?
 
@@ -22,9 +22,9 @@ A divisão foi feita a partir de uma planilha de horários disponíveis dos inte
 
 ## Distribuição das Tarefas
 
-Tarefa                 | Integrantes | 
+Tarefa                 | Integrantes |
 ----------------------------|--------|
-Entender o contexto do projeto | Todos os integrantes | 
+Entender o contexto do projeto | Todos os integrantes |
 Configurar o ambiente       | Todos os integrantes |
 [[FEATURE] Supporters Page Design](https://github.com/FGA-GCES/houdini/issues/1) | [dansousamelo](https://github.com/dansousamelo) e [lucasgandac](https://github.com/lucasgandac) |
 [[BUG] Exclusionary term related to Custom Fields](https://github.com/FGA-GCES/houdini/issues/2) | [heronsousa](https://github.com/heronsousa) e [tamarabarbosa](https://github.com/tamarabarbosa) |
@@ -37,6 +37,6 @@ Configurar o ambiente       | Todos os integrantes |
 
 ## Versionamento
 
-Modificação                  | Autores | Data | 
+Modificação                  | Autores | Data |
 -----------------------------|---------|------|
 Documentação do planejamento da sprint 1  | [igor-paiva](https://github.com/igor-paiva) e [thiagolopess](https://github.com/thiagolopess) | 15/08/2021 |
