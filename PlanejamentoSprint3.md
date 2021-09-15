@@ -4,26 +4,27 @@
 
 ## Qual o objetivo da Sprint?
 
-Nessa Sprint, o principal objetivo é trabalhar em novas issues com o envolvimento de toda a equipe em código, definindo novos pareamentos. Porém caso haja pendências essas devem ser resolvidos nos primeiros dias da sprint.
+Nesta Sprint, o principal objetivo é finalizar as pendências da Sprint passada e organizar o grupo para que possamos realizar mais entregas no decorrer das próximas Sprints.
 
 ## Pareamento
 
 ### Critérios para a divisão
 
-Foi definido novas duplas e trio para esta sprint. O critério de divisão foi pegar os membros que já haviam tido contato com o código e colocando cada um em um grupo, de forma que o conhecimento seja melhor distribuído.
+Devido a alguns problemas de organização e a saída de alguns integrantes do grupo decidimos manter a divisão anterior.
 
 ### Divisão
 
-- [marcelog5](https://github.com/marcelog5) e [nicaloribeiro](https://github.com/nicaloribeiro)
-- [thiagolopess](https://github.com/thiagolopess) e [lucasgandac](https://github.com/lucasgandac)
-- [igor-paiva](https://github.com/igor-paiva), [heronsousa](https://github.com/heronsousa) e [dansousamelo](https://github.com/dansousamelo)
+- [dansousamelo](https://github.com/dansousamelo) e [lucasgandac](https://github.com/lucasgandac)
+- [IagoTheophilo](https://github.com/iagotheophilo) e [nicaloribeiro](https://github.com/nicaloribeiro)
+- [heronsousa](https://github.com/heronsousa) e [tamarabarbosa](https://github.com/tamarabarbosa)
+- [igor-paiva](https://github.com/igor-paiva), [marcelog5](https://github.com/marcelog5) e [thiagolopess](https://github.com/thiagolopess)
 
 ## Distribuição das Tarefas
 
 Tarefa                 | Integrantes |
 ----------------------------|--------|
-|  |  |
-
+[[FEATURE] Supporters Page Design](https://github.com/FGA-GCES/houdini/issues/1) | [dansousamelo](https://github.com/dansousamelo) e [lucasgandac](https://github.com/lucasgandac) |
+[The nonprofit creation allows you to create it with a state that is not in the US](https://github.com/FGA-GCES/houdini/issues/4) | [igor-paiva](https://github.com/igor-paiva), [marcelog5](https://github.com/marcelog5) e [thiagolopess](https://github.com/thiagolopess) |
 
 ## Referências
 

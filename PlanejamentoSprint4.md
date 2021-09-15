@@ -14,6 +14,8 @@ Foi definido novas duplas e trio para esta sprint. O critério de divisão foi p
 
 ### Divisão
 
+Alguns membros do grupo retiraram a disciplina ([IagoTheophilo](https://github.com/iagotheophilo) e [tamarabarbosa](https://github.com/tamarabarbosa)), dessa forma nos organizamos apenas com 7 integrantes.
+
 - [marcelog5](https://github.com/marcelog5) e [nicaloribeiro](https://github.com/nicaloribeiro)
 - [thiagolopess](https://github.com/thiagolopess) e [lucasgandac](https://github.com/lucasgandac)
 - [igor-paiva](https://github.com/igor-paiva), [heronsousa](https://github.com/heronsousa) e [dansousamelo](https://github.com/dansousamelo)

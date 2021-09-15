@@ -10,8 +10,7 @@
 ### Aspectos positivos
 
 - O grupo obteve um entendimento maior do projeto
-- Melhores a comunicação com os mantenedores
-- Uma das issues foi merjada no projeto original
+- Melhor comunicação com os mantenedores
 - Issue de design teoricamente finalizada
 
 ### Problemas / soluções
