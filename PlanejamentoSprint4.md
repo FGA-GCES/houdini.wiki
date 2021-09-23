@@ -24,7 +24,7 @@ Alguns membros do grupo retiraram a disciplina ([IagoTheophilo](https://github.c
 
 Tarefa                 | Integrantes |
 ----------------------------|--------|
-|  |  |
+[[FEATURE] Change to using strict Typescript](https://github.com/houdiniproject/houdini/issues/661) | [thiagolopess](https://github.com/thiagolopess) e [lucasgandac](https://github.com/lucasgandac) |
 
 
 ## Referências
