@@ -1,13 +1,5 @@
-* [Home](Home)
+* [Home](https://github.com/FGA-GCES/houdini/wiki/Home-01-22)
 
 * Sprint 1
-  * [Planejamento](PlanejamentoSprint1)
-  * [Revisão](RevisaoSprint1)
-* Sprint 2
-  * [Planejamento](PlanejamentoSprint2)
-  * [Revisão](RevisaoSprint2)
-* Sprint 3
-  * [Planejamento](PlanejamentoSprint3)
-  * [Revisão](RevisaoSprint3)
-* Sprint 4
-  * [Planejamento](PlanejamentoSprint4)
+  * [Planejamento](https://github.com/FGA-GCES/houdini/wiki/Sprint1--01.22)
+ 
