@@ -35,10 +35,41 @@ Entender o contexto do projeto | Todos
 Configurar o ambiente | Todos
 [[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510) | [luisgfmarques](https://github.com/luisgfmarques) e  [victorhugo21](https://github.com/victorhugo21)
 [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123) | [Giuulob89](https://github.com/Giuulob89) e [murilogds](https://github.com/murilogds)
-[Add utm_* parameters to Facebook and Twitter shares](https://github.com/houdiniproject/houdini/issues/130) ou [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354) | [Carlacangussu](https://github.com/Carlacangussu), [Rafaelltm](https://github.com/Rafaelltm) e [faco400](https://github.com/faco400) 
+[Add utm_* parameters to Facebook and Twitter shares](https://github.com/houdiniproject/houdini/issues/130) ou [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354) | [Carlacangussu](https://github.com/Carlacangussu), [Rafaelltm](https://github.com/Rafaelltm) e [faco400](https://github.com/faco400)
+
+# Revisão da Sprint 1 - (23/06/2022 - 05/07/2022)
+## O que ficou pronto nessa Sprint?
+
+- Configuração do ambiente
+- Organização da equipe
+- Divisão dos pares que trabalharão juntos
+- Divisão de issues entre pares
+
+## Aspectos da Sprint
+
+### Aspectos positivos
+
+- Configuração do ambiente deu certo, apesar dos problemas
+- Reunião com a metacoach, ajudou bastante tirou dúvidas e deu uma boa introdução sobre o projeto
+- Inclusão da metacoach no canal de comunicação do grupo
+- Início do entendimento das issues
+
+### Problemas / soluções
+
+- Ainda iniciando no contexto das issues, porém as soluções ficarão para a próxima sprint
+  - Estudar contexto do projeto como um todo, tornando o entendimento das issues mais rápido
+- Saída de 2 membros da equipe
+  - Mais colaboração da equipe uns com os outros
+
+## O que vem a seguir?
+
+- Início dos desenvolvimentos das issues
+- Peagar feedback com metacoach e demais mantenedores
+- Atribuição de mais tarefas à equipe
 
 ## Versionamento
 
 Modificação | Autores | Data
 ------------|---------|-------
 Documentação do planejamento da sprint 1 | [Carlacangussu](https://github.com/Carlacangussu) | 04/07/2022
+Adição da parte de revisão da sprint| [Giuulob89](https://github.com/Giuulob89) | 05/07/2022
