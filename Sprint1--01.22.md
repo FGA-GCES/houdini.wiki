@@ -1,9 +1,9 @@
 # Planejamento da Sprint 1 - (23/06/2022 - 05/07/2022)
 
 ## Objetivo da Sprint 
-A primeira sprint foi dedicada ao entendimento do projeto e a configuração do ambiente de desenvolvimento localmente. Além disso, foi realizado o pareamento dos integrantes e escolha das primeiras issues a serem trabalhadas.
+A primeira sprint foi dedicada ao entendimento do projeto e à configuração do ambiente de desenvolvimento localmente. Além disso, foi realizado o pareamento dos integrantes e escolha das primeiras issues a serem trabalhadas.
 
-## Isseus
+## Issues
 
 Para iniciar a contribuição com projeto Houdini a equipe escolheu as seguintes issues:
 
