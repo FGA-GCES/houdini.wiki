@@ -51,7 +51,11 @@ Entender o contexto do projeto | Todos
 * Rápida comunicação com o mantenedor
 
 ### Problemas / soluções
-- 
+- PR não aceito
+  - Entender o motivo de não ter sido aceito e corrigir o que for necessário
+- PR aceito se desdobrou em novas demandas, não fechando a issue corretamente
+  - Abrir novas issues com as novas demandas
+  - Resolver as novas demandas 
 
 ## O que vem a seguir?
 - Popular o banco de dados
