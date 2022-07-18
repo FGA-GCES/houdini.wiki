@@ -5,5 +5,5 @@
   * [Revisão](https://github.com/FGA-GCES/houdini/wiki/Sprint1--01.22)
 
 * Sprint 2
-  *[ Planejamento](https://github.com/FGA-GCES/houdini/wiki/Sprint-2---01-22)
+  * [Planejamento](https://github.com/FGA-GCES/houdini/wiki/Sprint-2---01-22)
  
