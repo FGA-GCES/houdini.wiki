@@ -35,3 +35,32 @@ Entender o contexto do projeto | Todos
 [[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510) | [luisgfmarques](https://github.com/luisgfmarques) e  [victorhugo21](https://github.com/victorhugo21)
 [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123) | [Giuulob89](https://github.com/Giuulob89) e [murilogds](https://github.com/murilogds)
 [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354) | [Carlacangussu](https://github.com/Carlacangussu), [Rafaelltm](https://github.com/Rafaelltm) e [faco400](https://github.com/faco400)
+
+# Revisão da sprint 2 (06/07/22 - 19/07/22)
+
+## O que ficou pronto nessa sprint?
+* Conclusão da issue [[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510), com PR aceito
+* Conclusão da issue [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123), com abertura de PR
+* Conclusão da issue [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354), com abertura de PR
+
+## Aspectos da Sprint
+
+### Aspectos positivos
+* Familiarização com o processo de contribuição da comunidade
+* Maior entrozamento entre os subgrupos
+* Rápida comunicação com o mantenedor
+
+### Problemas / soluções
+- 
+
+## O que vem a seguir?
+- Popular o banco de dados
+- Atualizar read me
+- Dockerizar o projeto
+
+## Versionamento
+
+Modificação | Autores | Data
+------------|---------|-------
+Documentação do planejamento e revisão da sprint 2 | [Carlacangussu](https://github.com/Carlacangussu) | 18/07/2022
+
