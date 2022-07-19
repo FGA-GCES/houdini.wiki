@@ -11,6 +11,8 @@ Para iniciar a contribuição com projeto Houdini a equipe escolheu as seguintes
 * [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123)
 * [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354)
 
+Além disso, definimos quais pares iriam contribuir com as issues sugeridas pela nossa metacoach.
+
 ### Critérios de escolha
 
 Para escolha das issues foi utilizada como filtro a label *good first issue*. Pois, a equipe está na fase de familiarização com a comunidade houdini. Dentre as issue listadas como *good first issue* foram escolhidas as que o grupo acredita ser mais condizente as habilidades dos seus integrantes, nesse primeiro momento. 
@@ -32,15 +34,15 @@ Como a equipe possue 7 pessoas foi estabelecido que seriam formadas duas duplas 
 Tarefa | Integrante
 -------|-----------
 Entender o contexto do projeto | Todos 
-[[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510) | [luisgfmarques](https://github.com/luisgfmarques) e  [victorhugo21](https://github.com/victorhugo21)
-[Cron job rake name](https://github.com/houdiniproject/houdini/issues/123) | [Giuulob89](https://github.com/Giuulob89) e [murilogds](https://github.com/murilogds)
-[[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354) | [Carlacangussu](https://github.com/Carlacangussu), [Rafaelltm](https://github.com/Rafaelltm) e [faco400](https://github.com/faco400)
+[[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510) e Docker | [luisgfmarques](https://github.com/luisgfmarques) e  [victorhugo21](https://github.com/victorhugo21)
+[Cron job rake name](https://github.com/houdiniproject/houdini/issues/123) e Readme | [Giuulob89](https://github.com/Giuulob89) e [murilogds](https://github.com/murilogds)
+[[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354) e Scripts do Banco | [Carlacangussu](https://github.com/Carlacangussu), [Rafaelltm](https://github.com/Rafaelltm) e [faco400](https://github.com/faco400)
 
 # Revisão da sprint 2 (06/07/22 - 19/07/22)
 
 ## O que ficou pronto nessa sprint?
 * Conclusão da issue [[FEATURE] use erb-lint](https://github.com/houdiniproject/houdini/issues/510), com PR aceito
-* Conclusão da issue [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123), com abertura de PR
+* Conclusão da issue [Cron job rake name](https://github.com/houdiniproject/houdini/issues/123), com PR aceito
 * Conclusão da issue [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354), com abertura de PR
 
 ## Aspectos da Sprint
@@ -59,7 +61,7 @@ Entender o contexto do projeto | Todos
 
 ## O que vem a seguir?
 - Popular o banco de dados
-- Atualizar read me
+- Atualizar Readme
 - Dockerizar o projeto
 
 ## Versionamento
@@ -67,4 +69,5 @@ Entender o contexto do projeto | Todos
 Modificação | Autores | Data
 ------------|---------|-------
 Documentação do planejamento e revisão da sprint 2 | [Carlacangussu](https://github.com/Carlacangussu) | 18/07/2022
+Ajustes finais na wiki | [Giuulob89](https://github.com/Giuulob89) | 19/07/2022
 
