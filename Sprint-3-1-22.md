@@ -44,6 +44,7 @@ Tarefa | Integrante
 * inicio da issue [[FEATURE] Dockerize the project](https://github.com/FGA-GCES/houdini/issues/99)
 * Conclusão da issue [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354), com abertura de PR Aceito
 * PR Aberto das melhorias no README [[FEATURE] README Improvements](https://github.com/houdiniproject/houdini/issues/1236)
+* Criação da issue [[BUG] Rails spec failing based on local currency](https://github.com/houdiniproject/houdini/issues/1235)
 
 ## Aspectos da Sprint
 
