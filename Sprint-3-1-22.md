@@ -43,7 +43,7 @@ Tarefa | Integrante
 * Criação da issue [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264),
 * inicio da issue [[FEATURE] Dockerize the project](https://github.com/FGA-GCES/houdini/issues/99)
 * Conclusão da issue [[BUG] NPM dependency validator uses an offensive term as part of this API](https://github.com/houdiniproject/houdini/issues/354), com abertura de PR Aceito
-
+* PR Aberto das melhorias no README [[FEATURE] README Improvements](https://github.com/houdiniproject/houdini/issues/1236)
 
 ## Aspectos da Sprint
 
