@@ -9,4 +9,4 @@
   * [Revisão](https://github.com/FGA-GCES/houdini/wiki/Sprint-2---01-22)
 * Sprint 3
   * [Planejamento](https://github.com/FGA-GCES/houdini/wiki/Sprint-3-1-22)
-  * [Revisão](https://github.com/FGA-GCES/houdini/wiki/Sprint-3-1-22)
+  * [Revisão](https://github.com/FGA-GCES/houdini/wiki/Sprint-3-1-22#revisão-da-sprint-3-190722---020822)
