@@ -16,5 +16,7 @@
   * [Planejamento](https://github.com/FGA-GCES/houdini/wiki/Sprint-4)
   * [Revisão](https://github.com/FGA-GCES/houdini/wiki/Sprint-4)
 
-* Apresentação Final
-  * [Entrega Final](https://github.com/FGA-GCES/houdini/wiki/Entrega-Final)
+* Entrega Final
+  * [Apresentação Final](https://github.com/FGA-GCES/houdini/wiki/Entrega-Final)
+  * [Quadro Resumo](https://github.com/FGA-GCES/houdini/wiki/Quadro-Resumo)
+
