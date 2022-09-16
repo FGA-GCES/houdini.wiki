@@ -1,29 +1,28 @@
-**Link da apresentação:**
+**Link da apresentação:** https://youtu.be/8wR1lMG6p7I
 
- **Issue Open** | **Issue fix** | **Commit** | **Dupla/Trio** 
-----------------|---------------|------------|---------------
-[ [FEATURE] use erb-lint #510 ](https://github.com/houdiniproject/houdini/issues/510)| [Add erb-lint #1204](https://github.com/houdiniproject/houdini/pull/1204/commits/296e1f00e9679ea60a3e0392f9cd58b2ec5fa359)| [Add erb-lint ](https://github.com/houdiniproject/houdini/pull/1204/commits/296e1f00e9679ea60a3e0392f9cd58b2ec5fa359) | Vitor e Luís
-[ [FEATURE] use erb-lint #510 ](https://github.com/houdiniproject/houdini/issues/510)| [Add erb-lint #1204](https://github.com/houdiniproject/houdini/pull/1204/commits/296e1f00e9679ea60a3e0392f9cd58b2ec5fa359)|[Correct file path](https://github.com/houdiniproject/houdini/pull/1204/commits/3f13c4ce995426126bc46c12f4560e0fd6ba13b0) | Vitor e Luís
-[ Cron job rake name #123 ](https://github.com/houdiniproject/houdini/issues/123) | [Change Cron job rake name #1208](https://github.com/houdiniproject/houdini/pull/1208) |[Change heroku scheduled job name to cron job runner](https://github.com/houdiniproject/houdini/pull/1208/commits/4551ade48ae6a14c067876acc6dc3dcb8254a202) | Giulia e Murilo
-[ Cron job rake name #123 ](https://github.com/houdiniproject/houdini/issues/123) | [Change Cron job rake name #1208](https://github.com/houdiniproject/houdini/pull/1208) | [Recreate heroku scheduled job task legacy file](https://github.com/houdiniproject/houdini/pull/1208/commits/285c17b015f68314d4355805478c6d686eff3dd8) |Giulia e Murilo
-[ Cron job rake name #123 ](https://github.com/houdiniproject/houdini/issues/123) | [Change Cron job rake name #1208](https://github.com/houdiniproject/houdini/pull/1208) | [Fix style errors on legacy scheduler](https://github.com/houdiniproject/houdini/pull/1208/commits/9bf6990fa3cb29615777369c61de9b14a8110f61) |Giulia e Murilo
-[[BUG] NPM dependency validator uses an offensive term as part of its API #354](https://github.com/houdiniproject/houdini/issues/354) | [Removed offensive term from project #1243](https://github.com/houdiniproject/houdini/pull/1243) | [Removed offensive term from project](https://github.com/houdiniproject/houdini/pull/1243/commits/78856364ae2b2e07ff3766db079bbf52e8621f03) | Carla, Rafael e Vinícius
-[[BUG] NPM dependency validator uses an offensive term as part of its API #354](https://github.com/houdiniproject/houdini/issues/354) | [Removed offensive term from project #1243](https://github.com/houdiniproject/houdini/pull/1243) |[Add unit tests for removeChar](https://github.com/houdiniproject/houdini/pull/1243/commits/829768ac3f26a5784e6e36155cc633e180550f76) |Carla, Rafael e Vinícius
-[[BUG] NPM dependency validator uses an offensive term as part of its API #354](https://github.com/houdiniproject/houdini/issues/354) | [Removed offensive term from project #1243](https://github.com/houdiniproject/houdini/pull/1243) | [Add type of removeChar and change parameters type ](https://github.com/houdiniproject/houdini/pull/1243/commits/b53f9de26965483095dde2d6f887b8b3f4f071dc) | Carla, Rafael e Vinícius
-[[BUG] NPM dependency validator uses an offensive term as part of its API #354](https://github.com/houdiniproject/houdini/issues/354) | [Removed offensive term from project #1243](https://github.com/houdiniproject/houdini/pull/1243) | [Add licence header to utils.spec](https://github.com/houdiniproject/houdini/pull/1243/commits/e3a588a929bc78b6f30c9758e9541d7a277c6a4c) | Carla, Rafael e Vinícius
-[[BUG]Rails spec failing based on local currency #1235](https://github.com/houdiniproject/houdini/issues/1235) |[Use nonprofit currency symbol on donation queries #1323](https://github.com/houdiniproject/houdini/pull/1323)| [Use nonprofit currency symbol to show amount on donation queries](https://github.com/houdiniproject/houdini/pull/1323/commits/c5ad411c6f65015f1974fd8786305bb60e00a671)| Giulia e Murilo
-[[BUG]Rails spec failing based on local currency #1235](https://github.com/houdiniproject/houdini/issues/1235) |[Use nonprofit currency symbol on donation queries #1323](https://github.com/houdiniproject/houdini/pull/1323)|[Move print currency method to currency format module ](https://github.com/houdiniproject/houdini/pull/1323/commits/4bb01d9b1012d5679fa97e3f2304c3620f326657) | Giulia e Murilo
-[[FEATURE] Add more tests to legacy_react/src/lib/utils.ts #1278](https://github.com/houdiniproject/houdini/issues/1278) | [Add unit jest tests to all functions in utils](https://github.com/houdiniproject/houdini/pull/1317) |[Add unit jest tests to all functions in utils](https://github.com/houdiniproject/houdini/pull/1317/commits/0b31c518da6b6d5d8447a26146df0b0308e7459d) |Carla, Rafael e Vinícius
-[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236)| [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279)| [Make readme improvements (wip)](https://github.com/houdiniproject/houdini/pull/1279/commits/a2f1b2b5aac34ce09340c8d1ccf354f5d3fb288c) | Giulia e Murilo
-[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236) | [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279) | [Update readme with icons and ajustment in the use of sudo](https://github.com/houdiniproject/houdini/pull/1279/commits/caa8541c80f617580bc3ea4d0d72ceaa565298e7) | Giulia e Murilo
-[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236)| [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279)| [Change icon colors](https://github.com/houdiniproject/houdini/pull/1279/commits/d8c765cf3fdfe7178a92a8708420f4a68ad6570d) | Giulia e Murilo
-[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236)| [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279)|[Change text in postgres installation](https://github.com/houdiniproject/houdini/pull/1279/commits/f510ef4e39bb2f85552b8fda2701c7abfc2ed931 ) | Giulia e Murilo
-[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236)| [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279)| [Change images path ](https://github.com/houdiniproject/houdini/pull/1279/commits/919cd4037dcf65adff63ad22225141e260237428)| Giulia e Murilo
+**Obs:** Todos os commits e Pull Requests da disciplina foram feitos ou em dupla ou em trio visto que os membros estavam sempre trabalhando em pareamento.
 
-**PR's realizados:** 6
-**PR's aceitos:** 4
+## Quadro Resumo
+
+ **Dupla/Trio** | **Número de Commits** | **PRs Abertos** | **PRs Aceitos** 
+----------------|-----------------------|-----------------|-----------------
+ Giulia e Murilo | 10 | 3 | 1
+ Vitor e Luis | 2 | 1 | 1
+ Carla, Rafael e Vinícius | 5 | 2 | 2
+
+## Tabela de Issues por dupla/trio
+
+ **Issue Open** | **Issue fix** | **Dupla/Trio** 
+----------------|---------------|---------------
+[ [FEATURE] use erb-lint #510 ](https://github.com/houdiniproject/houdini/issues/510)| [Add erb-lint ](https://github.com/houdiniproject/houdini/pull/1204/commits/296e1f00e9679ea60a3e0392f9cd58b2ec5fa359) | Vitor e Luís
+[ Cron job rake name #123 ](https://github.com/houdiniproject/houdini/issues/123) | [Change Cron job rake name #1208](https://github.com/houdiniproject/houdini/pull/1208) | Giulia e Murilo
+[[BUG] NPM dependency validator uses an offensive term as part of its API #354](https://github.com/houdiniproject/houdini/issues/354) | [Removed offensive term from project #1243](https://github.com/houdiniproject/houdini/pull/1243) | Carla, Rafael e Vinícius
+[[BUG]Rails spec failing based on local currency #1235](https://github.com/houdiniproject/houdini/issues/1235) |[Use nonprofit currency symbol on donation queries #1323](https://github.com/houdiniproject/houdini/pull/1323)| Giulia e Murilo
+[[FEATURE] Add more tests to legacy_react/src/lib/utils.ts #1278](https://github.com/houdiniproject/houdini/issues/1278) | [Add unit jest tests to all functions in utils](https://github.com/houdiniproject/houdini/pull/1317) |Carla, Rafael e Vinícius
+[[FEATURE] README Improvements #1236](https://github.com/houdiniproject/houdini/issues/1236)| [Make readme improvements #1279](https://github.com/houdiniproject/houdini/pull/1279)| Giulia e Murilo
 
 Tabela de versionamento:
 Versão | Autor(es)| Data
 -------|---------|-----
 1.0| Carla R. Cangussú| 15/09/22 
+1.1| Murilo Gomes| 15/09/22
