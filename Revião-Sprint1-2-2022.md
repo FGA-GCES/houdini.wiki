@@ -32,7 +32,7 @@
 - Problema em subir o ambiente por mais da metade da equipe, o que causou um pouco de desmotivação.
   - Procurar/criar a Issue de modernização da Read.me que instrui quanto a configuração do ambiente e definir formas alternativas para configuração do projeto.
 - Problema com os testes da Issue que subiu pra PR
-  - 
+  - Entendimento maior dos problemas que impediram a validação por todos testes.
 
 ## O que vem a seguir?
 
