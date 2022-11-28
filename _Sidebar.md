@@ -1,3 +1,4 @@
+* [Início](https://github.com/FGA-GCES/houdini/wiki)
 
 * Houdini - Semestre 2022/1
   * [Página principal](https://github.com/FGA-GCES/houdini/wiki/Home-01-22)
