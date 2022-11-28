@@ -29,7 +29,7 @@ Como a equipe possue 9 pessoas foi estabelecido que seriam formadas três duplas
 ### Divisão
 
 * [Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) 
-* [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao]
+* [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao)
 * [Maicon Rodrigues](https://github.com/Maiconrq) e [Wellington Jonathan](https://github.com/wellpriz)
 * [Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) 
 
@@ -42,4 +42,4 @@ Entender o contexto do projeto | Todos
 Entender como a comunidade se comporta, e como se comunicar com a mesma | Todos 
 Configurar e subir o ambiente | Todos
 [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3) | [Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) 
-[[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) | [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao]
+[[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) | [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao)
