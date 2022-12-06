@@ -2,7 +2,8 @@
 
 | Data       | Versão | Descrição               | Autor(es)                          |
 | ---------- | ------ | ----------------------- | ---------------------------------- |
-| 28/11/2022 | 0.1    | Criação do documento e remodelagem da estrutura da wiki    | Pedro Helias Carlos                |
+| 28/11/2022 | 0.1    | Criação do documento e remodelagem da estrutura da wiki    | [Pedro Helias Carlos](https://github.com/pedrohelias)               |
+| 06/12/2022 | 0.2    | Adicionando políticas de branches    | [Gabrielly Assunção](https://github.com/GabriellyAssuncao)               |
 
 # Houdini
 
@@ -36,7 +37,21 @@ Essa padronização não era definitiva, sendo considerada como modelo desde Fev
 
 ## Branches
 
-(em construção):construction_worker::construction::warning:
+A divisão das branches tem o intuito de melhorar a dinâmica e a organização do fluxo de trabalho.
+
+### Feature 
+Essas são as branches na qual são desenvolvidos novos recursos ao projeto, elas serão criadas com o seguinte padrão: nome da tag + nome da branch camelCase.
+
+*Exemplo:*
+
+feature-branchName
+
+### Fix
+São branches no qual são realizadas correções de bugs encontrados em ambiente de produção, serão criadas com o padrão: nome da tag + nome da branch em camelCase.
+
+*Exemplo:*
+
+fix-branchName
 
 ## Commits
 
