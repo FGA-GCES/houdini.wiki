@@ -41,3 +41,4 @@ Tarefa | Integrante
 Configurar e subir o ambiente | Membros que ainda não conseguiram configurar o ambiente.
 [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3) | [Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) 
 [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) | [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao)
+[[BUG] Installation error on dev setup](https://https://github.com/houdiniproject/houdini/issues/1425) | [Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi)
