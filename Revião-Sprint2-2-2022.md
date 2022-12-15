@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição               | Autor(es)                          |
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 15/12/2022 | 0.1    | Criação do documento | Pedro Helias Carlos                |
+| 15/12/2022 | 0.2    | Atualização da documentação | Pedro Helias Carlos e Gabrielly Assunção               |
 
 
 # Revisão da Sprint 2 - (30/11/2022 - 15/12/2022)
@@ -29,7 +30,7 @@
   - O trio optou por essa Issue por conta de ter passado alguns problemas relatos nela e decidiu tentar resolve-la.
   - [Pull Request Realizado](https://github.com/houdiniproject/houdini/pull/1430)
 - Sobre a Issue [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264)
-  - Alterações foram realizadas provendo a correção solicitada pelo Leader do projeto, ainda faltando algumas realizações das solicitações. 
+  - Alterações foram realizadas provendo a correção solicitada pelo Leader do projeto, atualizado os problemas levantados e aguardando aceitaçao do PR
    - [Pull Request Realizado](https://github.com/houdiniproject/houdini/pull/1419)
 
 
