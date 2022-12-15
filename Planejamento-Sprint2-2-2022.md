@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição               | Autor(es)                          |
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 10/12/2022 | 0.1    | Criação do documento | Pedro Helias Carlos                |
+| 15/12/2022 | 0.2    | Alteração na descrição das Issues realizadas | Pedro Helias Carlos e João                |
 
 # Planejamento da Sprint 2 - (30/12/2022 - 15/12/2022)
 
@@ -15,6 +16,7 @@ Para dar continuidade a contribuição com projeto Houdini a equipe escolheu as 
 
 * [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3)
 * [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) -> Continuação das correções recebidas no feedback PR
+* [[BUG] Installation error on dev setup](https://https://github.com/houdiniproject/houdini/issues/1425)
 
 ### Critérios de escolha
 
