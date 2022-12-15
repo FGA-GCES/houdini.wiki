@@ -4,7 +4,7 @@
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 10/12/2022 | 0.1    | Criação do documento | Pedro Helias Carlos  |
 | 15/12/2022 | 0.2    | Alteração na descrição das Issues realizadas | Pedro Helias Carlos e João |
-| 15/12/2022 | 0.3    | Alteração na formatação da tabela de tarefas e adição da coluna 'status' | Pedro Helias Carlos e João |
+| 15/12/2022 | 0.3    | Alteração na formatação da tabela de tarefas e adição da coluna 'status' | João |
 
 # Planejamento da Sprint 2 - (30/12/2022 - 15/12/2022)
 
