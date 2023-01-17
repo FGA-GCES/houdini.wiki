@@ -35,7 +35,7 @@
   - A solução será revisada
 
 - A solução para rodar o Software no Manjaro foi adicionada.
-- A criar um script de automatização com ansible que está em [WIP] no repo FGA-GCES.
+- Criar um script de automatização com ansible que está em [WIP] no repo FGA-GCES.[[PR]](https://github.com/houdiniproject/houdini/pull/1474)
 
 ## O que vem a seguir?
 
