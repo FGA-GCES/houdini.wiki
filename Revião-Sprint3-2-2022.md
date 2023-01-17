@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição               | Autor(es)                          |
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 17/01/2022 | 0.1    | Criação do documento | Pedro Helias Carlos                |
+| 17/01/2022 | 0.1    | New Feat instalação | Wellington jonathan, Maicon Rodrigues|
 
 
 
@@ -28,12 +29,13 @@
 - Duas Issues foram propostas para melhorias no repositório, e melhorias nas políticas de contribuição.
   - Ainda não foram respondidas nem receberam feedback pelo mantenedor do projeto.
   - Nas Issues anteriores que a dupla trabalhou, essas alterações já começaram a ser pré-realizadas, como modelo do que se espera a ser seguido nas novas issues e políticas.
-
+- falhas ao tentar rodar o Docker composer disponibilizado na issue com problemas de compilações nas Gens dentro do docker.
 - Algumas issues que subiram PR ainda estão com problema nos testes automatizados via pipeline
   - Essas issues irão retornar para desenvolvimento e alteradas de acordo com o citado nos testes. 
   - A solução será revisada
 
 - A solução para rodar o Software no Manjaro foi adicionada.
+- A criar um script de automatização com ansible que está em [WIP] no repo FGA-GCES.
 
 ## O que vem a seguir?
 
