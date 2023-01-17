@@ -4,31 +4,38 @@
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 17/01/2022 | 0.1    | Criação do documento | Victor de Souza Cabral  |
 
-# Planejamento da Sprint 3 - (16/12/2022 - 17/12/2022)
+# Planejamento da Sprint 3 - (16/12/2022 - 17/01/2023)
 
 ## Objetivo da Sprint 
-A terceira sprint do projeto será dedicada a resolução de Issues técnicas, correção nos PR's que subiram e receberam feedbacks.
+A terceira sprint do projeto será dedicada a resolução de Issues técnicas já existentes, criação de novas issues após identificação de problemas, propostas de melhoria para as políticas do repositório e propostas de padronização para as issues.
 
 ## Issues
 
 Para dar continuidade a contribuição com projeto Houdini a equipe escolheu as seguintes issues:
 
-* [[BUG] Reorder the RBENV in the readme](https://github.com/houdiniproject/houdini/issues/1448https://github.com/houdiniproject/houdini/issues/1448)
-* [[FEATURE] Suggested image resolution in campaign creation could be improved](https://github.com/houdiniproject/houdini/issues/1469)
-* [NonprofitMailer.refund incorrectly tries to send even if nothing in to:](https://github.com/houdiniproject/houdini/issues/1454)
-* [[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471)
+* [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3)
+* [[BUG] Problems with installation on Manjaro](https://github.com/houdiniproject/houdini/issues/1438)
 * [[FEATURE]  1468](https://github.com/houdiniproject/houdini/issues/1468)
 * [[FEATURE]  1462](https://github.com/houdiniproject/houdini/issues/1462)
+* [NonprofitMailer.refund incorrectly tries to send even if nothing in to:](https://github.com/houdiniproject/houdini/issues/1454)
+* [[BUG] Reorder the RBENV in the readme](https://github.com/houdiniproject/houdini/issues/1448)
+* [Add utm_* parameters to Facebook and Twitter shares](https://github.com/houdiniproject/houdini/issues/130)
+* [[FEATURE] Suggested image resolution in campaign creation could be improved](https://github.com/houdiniproject/houdini/issues/1469)
+* [[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471)
 
 ### Critérios de escolha
 
-Para escolha das issues foi utilizada como filtro a label *good first issue* e as habilidades prévias dos pares formados para essa sprint. Issues listadas como *good first issue* são recomendadas para iniciantes e pessoas que não possuem muita familiridade com o projeto. Por esse motivo, foi selecionada. A outra issue foi selecionada após ponderação da dificuldade versus as habilidades do par que a selecionou.
+Para escolha das issues foi utilizado como critério as habilidades prévias dos pares formados para essa sprint, além da peocura de issues que consideramos possíveis de realizar no período da sprint. 
+
+Issues também foram criadas após análises do projeto e repositório. Dessa forma propostas de melhorias foram consideradas e apresentadas nessas issues.
 
 ## Pareamento
 
 ### Critérios para a divisão
 
-Como a equipe possue 9 pessoas foi estabelecido que seriam formadas três duplas e um trio. A partir dessa decisão e das issues escolhidas cada integrante colocou seu nome na issue que desejava trabalhar. Desse modo, foi realizado o pareamento. 
+Como a equipe possue 9 pessoas foi estabelecido que seriam formadas três duplas e um trio. A partir dessa decisão e das issues escolhidas cada integrante colocou seu nome na issue que desejava trabalhar. Desse modo, foi realizado o pareamento.
+
+Também se utilizou comentários para marcar os participantes, já que a opção de assignees não está disponível atualmente.
 
 ### Divisão
 
@@ -42,7 +49,6 @@ Como a equipe possue 9 pessoas foi estabelecido que seriam formadas três duplas
 
 Integrantes | Tarefa | Status
 ------------|--------|-------
-Membros que ainda não conseguiram configurar o ambiente. | Configurar e subir o ambiente. |
-[Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) |  [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3) |
-[Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) | [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) |
-[Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) | [[BUG] Installation error on dev setup](https://https://github.com/houdiniproject/houdini/issues/1425) | [[PR] Updating readme with rbenv](https://github.com/houdiniproject/houdini/pull/1441)
+[Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) |  [Take saved info out of public and make that folder generated data only](https://github.com/houdiniproject/houdini/issues/3) <br><br> [[BUG] Problems with installation on Manjaro](https://github.com/houdiniproject/houdini/issues/1438) | [Resolve errors page fix](https://github.com/houdiniproject/houdini/pull/1439) <br><br> [Add manjaro installation](https://github.com/houdiniproject/houdini/pull/1463) |
+[Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) | [[FEATURE]  1468](https://github.com/houdiniproject/houdini/issues/1468) <br><br> [[FEATURE]  1462](https://github.com/houdiniproject/houdini/issues/1462)|
+[Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) | [NonprofitMailer.refund incorrectly tries to send even if nothing in to:](https://github.com/houdiniproject/houdini/issues/1454)<br><br>[[BUG] Reorder the RBENV in the readme](https://github.com/houdiniproject/houdini/issues/1448)<br><br>[Add utm_* parameters to Facebook and Twitter shares](https://github.com/houdiniproject/houdini/issues/130)<br><br>[[FEATURE] Suggested image resolution in campaign creation could be improved](https://github.com/houdiniproject/houdini/issues/1469)<br><br>[[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471) | [the method refund notification sends emails only if the array named emails has any occurrences](https://github.com/houdiniproject/houdini/pull/1460)<br><br>[Separating rbenv install from project setup](https://github.com/houdiniproject/houdini/pull/1461)<br><br>[[WIP] Feature/add utm parameters](https://github.com/houdiniproject/houdini/pull/1473)<br><br>[Change suggestion image resolution](https://github.com/houdiniproject/houdini/pull/1470)<br><br>[button spacing fix](https://github.com/houdiniproject/houdini/pull/1472)
