@@ -16,6 +16,7 @@ Para dar continuidade a contribuição com projeto Houdini a equipe escolheu as 
 * [[BUG] Reorder the RBENV in the readme](https://github.com/houdiniproject/houdini/issues/1448https://github.com/houdiniproject/houdini/issues/1448)
 * [[FEATURE] Suggested image resolution in campaign creation could be improved](https://github.com/houdiniproject/houdini/issues/1469)
 * [NonprofitMailer.refund incorrectly tries to send even if nothing in to:](https://github.com/houdiniproject/houdini/issues/1454)
+* [[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471)
 * [[FEATURE]  1468](https://github.com/houdiniproject/houdini/issues/1468)
 * [[FEATURE]  1462](https://github.com/houdiniproject/houdini/issues/1462)
 
