@@ -6,7 +6,7 @@
 | 15/12/2022 | 0.2    | Alteração na descrição das Issues realizadas | Pedro Helias Carlos e João |
 | 15/12/2022 | 0.3    | Alteração na formatação da tabela de tarefas e adição da coluna 'status' | João |
 
-# Planejamento da Sprint 2 - (30/12/2022 - 15/12/2022)
+# Planejamento da Sprint 2 - (30/11/2022 - 15/12/2022)
 
 ## Objetivo da Sprint 
 A segunda sprint do projeto será dedicada a conclusão do setup do projeto por parte dos projetos (subir ambiente, interação com o projeto, entre outros), e resolução de Issues técnicas, correção nos PR's que subiram e receberam feedbacks, além de consertar algumas coisas presentes na wiki.
