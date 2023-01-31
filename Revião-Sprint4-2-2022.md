@@ -19,6 +19,9 @@
 
 - Evolução na issue [[BUG] No spec for NonprofitMailer](https://github.com/houdiniproject/houdini/issues/1478)
 
+- Descontinuação da issue [[WIP] Feat/add ansible #1474](https://github.com/houdiniproject/houdini/pull/1474)  pr foi encerrado pelo mantenedor.
+- Evolução do desenvolvimento Dockerização [[WIP] Building web dockerfile](https://github.com/thoughtbot/houdini/pull/1) aguardando avaliação do [PR](https://github.com/thoughtbot/houdini/pull/1)
+
 ## Aspectos da Sprint
 
 ### Aspectos positivos
