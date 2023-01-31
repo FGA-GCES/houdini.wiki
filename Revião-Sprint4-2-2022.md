@@ -13,9 +13,17 @@
 
 - Evolução em relação as novas propostas de políticas de commit. -  [PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1486)  
 
+- Finalização da issue [[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471)
+
+- Ótimo progresso na issue [[FEATURE] Spacing between elements of the contribution process pages](https://github.com/houdiniproject/houdini/issues/1487)
+
+- Evolução na issue [[BUG] No spec for NonprofitMailer](https://github.com/houdiniproject/houdini/issues/1478)
+
 ## Aspectos da Sprint
 
 ### Aspectos positivos
+
+- Equipe está mais familiarizada com o projeto
 
 ### Problemas / soluções
 
@@ -25,4 +33,4 @@
 
 - Seleção de novas issues após finalização dos PR's.
 - Correções nos PR's solicitados.
-- Preparação para o último Show me the Code
+- Preparação para o último Show me the Code.
