@@ -4,7 +4,7 @@
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 30/01/2023 | 0.1    | Criação do documento | Pedro Helias Carlos  |
 
-# Planejamento da Sprint 3 - (17/01/2023 - 31/01/2023)
+# Planejamento da Sprint 4 - (17/01/2023 - 31/01/2023)
 
 ## Objetivo da Sprint 
 A quarta sprint do projeto será dedicada a resolução de Issues técnicas já existentes, criação de novas issues após identificação de problemas, propostas de melhoria para as políticas do repositório e propostas de padronização para as issues. Isso tudo envolvido juntamente ao trabalho individual
