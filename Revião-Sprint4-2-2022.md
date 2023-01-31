@@ -7,7 +7,7 @@
 
 
 
-# Revisão da Sprint 3 - (17/01/2023 - 31/01/2023)
+# Revisão da Sprint 4 - (17/01/2023 - 31/01/2023)
 
 ## O que ficou pronto nessa Sprint?
 
