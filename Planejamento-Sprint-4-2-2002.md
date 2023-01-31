@@ -7,7 +7,7 @@
 # Planejamento da Sprint 4 - (17/01/2023 - 31/01/2023)
 
 ## Objetivo da Sprint 
-A quarta sprint do projeto será dedicada a resolução de Issues técnicas já existentes, criação de novas issues após identificação de problemas, propostas de melhoria para as políticas do repositório e propostas de padronização para as issues. Isso tudo envolvido juntamente ao trabalho individual
+A quarta sprint do projeto será dedicada a resolução de Issues técnicas já existentes, criação de novas issues após identificação de problemas, propostas de melhoria para as políticas do repositório e propostas de padronização para as issues. Isso tudo envolvido juntamente ao trabalho individual.
 
 ## Issues
 
@@ -43,5 +43,5 @@ Integrantes | Tarefa | Status
 ------------|--------|-------
 [Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) | | |
 [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) |  [[FEATURE]New Policies Suggest](https://github.com/houdiniproject/houdini/issues/1468) | [PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1486)  |
-[Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) | ||
+[Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) | [[FEATURE] Payment option buttons on the payment page are too close to each other](https://github.com/houdiniproject/houdini/issues/1471)<br><br>[[FEATURE] Spacing between elements of the contribution process pages](https://github.com/houdiniproject/houdini/issues/1487)<br><br>[[BUG] No spec for NonprofitMailer](https://github.com/houdiniproject/houdini/issues/1478)|[PR #1472 - button spacing fix](https://github.com/houdiniproject/houdini/pull/1472)<br><br>[WIP - Feat/fix spacing between elements of the donation process pages](https://github.com/houdiniproject/houdini/pull/1489)<br><br>|
 [Wellington Jonathan](https://github.com/wellpriz) e [Maicon Rodrigues](https://github.com/Maiconrq) | | |
