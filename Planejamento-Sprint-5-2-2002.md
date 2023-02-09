@@ -42,7 +42,7 @@ Também se utilizou comentários para marcar os participantes, já que a opção
 
 Integrantes | Tarefa | Status
 ------------|--------|-------
-[Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) | | |
-[Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) |  [[FEATURE]New Policies Suggest](https://github.com/houdiniproject/houdini/issues/1468) <br><br> [[RESOLVE] Create a seeds task to have initial data on the db for development ](https://github.com/houdiniproject/houdini/pull/1419) | [PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1486)  <br><br> [ #1468 - "new commit policies added" ](https://github.com/houdiniproject/houdini/pull/1486)|
+[Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) | [[BUG] PR Labeler doesn't work right ](https://github.com/houdiniproject/houdini/issues/276) | [Added changes to dependabot for creating labels ](https://github.com/houdiniproject/houdini/pull/1488) |
+[Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) |  [[FEATURE]New Policies Suggest](https://github.com/houdiniproject/houdini/issues/1468) <br><br> [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) | [PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1486)  <br><br> [ #1468 - "new commit policies added" ](https://github.com/houdiniproject/houdini/pull/1486)|
 [Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) | |
 [Wellington Jonathan](https://github.com/wellpriz) e [Maicon Rodrigues](https://github.com/Maiconrq) | ||
