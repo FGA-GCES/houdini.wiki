@@ -3,6 +3,7 @@
 | Data       | Versão | Descrição               | Autor(es)                          |
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 09/02/2023 | 0.1    | Criação do documento | Pedro Helias Carlos  |
+| 09/02/2023 | 0.2    | Documentando contribuição de pareamento | João Victor Max  |
 
 # Planejamento da Sprint 5 - (31/01/2023 - 09/02/2023)
 
