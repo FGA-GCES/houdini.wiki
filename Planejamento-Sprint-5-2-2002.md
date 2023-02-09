@@ -4,6 +4,7 @@
 | ---------- | ------ | ----------------------- | ---------------------------------- |
 | 09/02/2023 | 0.1    | Criação do documento | Pedro Helias Carlos  |
 | 09/02/2023 | 0.2    | Documentando contribuição de pareamento | João Victor Max  |
+| 09/02/2023 | 0.3    | Documentando contribuição de pareamento | Wellington Jonathan  |
 
 # Planejamento da Sprint 5 - (31/01/2023 - 09/02/2023)
 
@@ -46,4 +47,4 @@ Integrantes | Tarefa | Status
 [Fellipe Pereira](https://github.com/fellipepcs) e [Dafne Moretti](https://github.com/DafneM) | [[BUG] PR Labeler doesn't work right ](https://github.com/houdiniproject/houdini/issues/276) | [Added changes to dependabot for creating labels ](https://github.com/houdiniproject/houdini/pull/1488) |
 [Pedro Helias](https://github.com/pedrohelias) e [Gabrielly Assuncao](https://github.com/GabriellyAssuncao) |  [[FEATURE]New Policies Suggest](https://github.com/houdiniproject/houdini/issues/1468) <br><br> [[FEATURE] Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/issues/1264) | [PR #1419 - Create a seeds task to have initial data on the db for development](https://github.com/houdiniproject/houdini/pull/1486)  <br><br> [ PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1419)|
 [Victor Cabral](https://github.com/victordscabral), [Kayro César](https://github.com/kayrocesar) e [João](https://github.com/joaobisi) |[[FEATURE] Spacing between elements of the contribution process pages](https://github.com/houdiniproject/houdini/issues/1487) | [PR #1489 - Spacing between elements of the contribution process pages](https://github.com/houdiniproject/houdini/pull/1489)
-[Wellington Jonathan](https://github.com/wellpriz) e [Maicon Rodrigues](https://github.com/Maiconrq) |[[WIP] Building web dockerfile](https://github.com/houdiniproject/houdini/pull/1474) |[ [[WIP] Building web dockerfile ](https://github.com/houdiniproject/houdini/pull/1474)|
+[Wellington Jonathan](https://github.com/wellpriz) e [Maicon Rodrigues](https://github.com/Maiconrq) |[[WIP] Building web dockerfile](https://github.com/houdiniproject/houdini/pull/1474) |[ [WIP] Building web dockerfile ](https://github.com/houdiniproject/houdini/pull/1474)|
