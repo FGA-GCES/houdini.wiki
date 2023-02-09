@@ -15,6 +15,8 @@
 
 - Finalização de PR - [Added changes to dependabot for creating labels](https://github.com/houdiniproject/houdini/pull/1488)
 
+- Evolução do desenvolvimento Dockerização [[WIP] Building web dockerfile](https://github.com/thoughtbot/houdini/pull/1) aguardando avaliação do [PR](https://github.com/thoughtbot/houdini/pull/1)
+
 
 
 ## Aspectos da Sprint
