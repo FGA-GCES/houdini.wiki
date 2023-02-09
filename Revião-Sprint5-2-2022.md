@@ -5,13 +5,15 @@
 | 01/09/2023 | 0.1    | Criação do documento | Pedro Helias Carlos                |
 
 
-# Revisão da Sprint 4 - (31/01/2023 - 09/01/2023)
+# Revisão da Sprint 5 - (31/01/2023 - 09/01/2023)
 
 ## O que ficou pronto nessa Sprint?
 
 - Correção e atualização da issue de políticas + Novas políticas(PR). -  [PR #1468 - "new commit policies added"](https://github.com/houdiniproject/houdini/pull/1486)  
 
 - Correção dos pontos citados pelo mantenedor do repositório e atualizações na resolução. - [[RESOLVE] Create a seeds task to have initial data on the db for development ](https://github.com/houdiniproject/houdini/pull/1419)
+
+- Finalização de PR - [Added changes to dependabot for creating labels](https://github.com/houdiniproject/houdini/pull/1488)
 
 
 
